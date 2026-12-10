@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Premier Hazard 7007 — Симулятор СГУ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">PREMIER HAZARD</div>
+      <div class="model">7007</div>
+    </header>
+
+    <div class="panel">
+      <div class="knob-group">
+        <div class="knob-label">OFF / VOL</div>
+        <div class="knob">
+          <div class="knob-marker"></div>
+        </div>
+        <input type="range" id="volume" min="0" max="100" value="70" />
+      </div>
+
+      <div class="mode-selector">
+        <div class="mode-label">STANDBY</div>
+        <div class="modes">
+          <button class="mode-btn" data-mode="hilo">HI-LO</button>
+          <button class="mode-btn" data-mode="yelp">YELP</button>
+          <button class="mode-btn active" data-mode="wail">WAIL</button>
+          <button class="mode-btn" data-mode="pulsar">PULSAR</button>
+        </div>
+        <div class="mode-label">PA / RADIO</div>
+      </div>
+
+      <div class="knob-group">
+        <div class="knob-label">MANUAL</div>
+        <div class="knob static">
+          <div class="knob-marker"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="btnStart" class="ctrl-btn primary">START / SIREN</button>
+      <button id="btnHorn" class="ctrl-btn horn">AIR HORN</button>
+      <button id="btnStop" class="ctrl-btn danger">STOP</button>
+    </div>
+
+    <div class="status">
+      <div class="led" id="ledPower"></div>
+      <span id="statusText">STANDBY</span>
+      <div class="led" id="ledActive"></div>
+    </div>
+
+    <footer>
+      <p>Симулятор звуков Premier Hazard 7007</p>
+      <p class="note">WAIL · YELP · HI-LO · PULSAR · AIR HORN</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
